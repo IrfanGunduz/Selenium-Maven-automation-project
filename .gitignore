@@ -1,0 +1,36 @@
+# Maven build
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# TestNG reports
+test-output/
+
+# Test reports
+allure-results/
+allure-report/
+screenshots/
+
+# Logs
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+*.properties.local
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/

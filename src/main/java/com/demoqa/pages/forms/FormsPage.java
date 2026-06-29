@@ -1,0 +1,18 @@
+package com.demoqa.pages.forms;
+
+import com.demoqa.pages.HomePage;
+import org.openqa.selenium.By;
+
+import static utilities.JavaScriptUtility.clickJS;
+import static utilities.JavaScriptUtility.scrollToElementJS;
+
+public class FormsPage extends HomePage {
+    private By practiceFormMenuItem = By.xpath("//span[normalize-space()='Practice Form']");
+
+    public PracticeFormPage clickPracticeForm(){
+        scrollToElementJS(practiceFormMenuItem);
+        clickJS(practiceFormMenuItem);
+        return new PracticeFormPage();
+
+    }
+}
